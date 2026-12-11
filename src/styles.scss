@@ -1,1 +1,9 @@
 /* You can add global styles to this file, and also import other style files */
+@use "../node_modules/bootstrap/scss/bootstrap.scss" as *;
+
+@use "../node_modules/@fortawesome/fontawesome-free/css/all.min.css" as *;
+
+body {
+    background: #dd5e89;
+    background: linear-gradient(to right, #dd5e89, #f7bb97);
+}
